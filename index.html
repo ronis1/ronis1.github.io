@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ronish Rajbanshi | Offensive Security Portfolio</title>
+  <meta name="description" content="Portfolio of Ronish Rajbanshi – Offensive Security enthusiast, web hacker, and CS student passionate about penetration testing and ethical hacking." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="snow-bg"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <ul class="nav-links">
+      <li><a href="#about" id="nav-about">About</a></li>
+      <li><a href="#skills" id="nav-skills">Skills</a></li>
+      <li><a href="projects.html" class="btn-nav" id="nav-view-projects">View Projects</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO / ABOUT -->
+  <section id="about" class="hero-section">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1 class="hero-name">Ronish <span class="green">Rajbanshi</span></h1>
+        <p class="hero-bio">
+          Pursuing a Bachelor's in Computer Science with a sharp focus on <span class="green">network security</span> and <span class="green">ethical hacking</span>. I build hands-on skills in Linux, networking, penetration testing, and offensive tooling — driven by curiosity and a passion for understanding systems from the inside out.
+          <br /><br />
+          Currently studying at <span style="color:#a5b4fc">Texas International College of IT and Management</span>, working toward a career in offensive security. Motivated, always learning, and hungry to connect with the security community.
+        </p>
+        <div class="hero-btns">
+          <a href="#skills" class="btn-primary" id="btn-skills">Explore Skills</a>
+          <a href="projects.html" class="btn-secondary" id="btn-projects-hero">View Projects</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/ronish-rajbanshi-349b80316/" target="_blank" id="link-linkedin" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/ronis1" target="_blank" id="link-github" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="profile.png" alt="Ronish Rajbanshi" class="hero-photo" id="profile-img" />
+      </div>
+    </div>
+    <a href="#skills" class="scroll-down" id="scroll-down" aria-label="Scroll down">
+      <span class="scroll-dot"></span>
+    </a>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills-section">
+    <div class="section-header">
+      <h2>My <span class="green">Arsenal</span></h2>
+      <p class="section-sub">Tools &amp; technologies I'm actively developing</p>
+    </div>
+    <div class="skills-grid">
+
+      <!-- Networking — Cyan -->
+      <div class="skill-card reveal fade-left" id="skill-networking">
+        <div class="skill-icon-wrap">
+          <img src="networking.png" alt="Networking" class="skill-icon-img" />
+        </div>
+        <h3>Networking</h3>
+        <p>TCP/IP, DNS, subnetting &amp; Wireshark packet analysis.</p>
+        <div class="skill-bar"><div class="skill-fill" style="--pct:70%; --bar-color:#00d4ff"></div></div>
+      </div>
+
+      <!-- Linux — Orange -->
+      <div class="skill-card reveal fade-down" id="skill-linux">
+        <div class="skill-icon-wrap">
+          <img src="linux.png" alt="Linux" class="skill-icon-img" />
+        </div>
+        <h3>Linux</h3>
+        <p>File system, permissions, process management &amp; offensive usage.</p>
+        <div class="skill-bar"><div class="skill-fill" style="--pct:75%; --bar-color:#ff8c42"></div></div>
+      </div>
+
+      <!-- Bash — Green -->
+      <div class="skill-card reveal fade-right" id="skill-bash">
+        <div class="skill-icon-wrap">
+          <img src="bash.png" alt="Bash Scripting" class="skill-icon-img" />
+        </div>
+        <h3>Bash Scripting</h3>
+        <p>Automation scripts, recon pipelines &amp; offensive one-liners.</p>
+        <div class="skill-bar"><div class="skill-fill" style="--pct:65%; --bar-color:#39ff7a"></div></div>
+      </div>
+
+      <!-- Python — Blue -->
+      <div class="skill-card reveal fade-left" id="skill-python">
+        <div class="skill-icon-wrap skill-svg-wrap">
+          <svg viewBox="0 0 64 64" class="skill-svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="py-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#4d9fff"/>
+                <stop offset="100%" stop-color="#a78bfa"/>
+              </linearGradient>
+              <filter id="glow-py"><feGaussianBlur stdDeviation="2" result="cb"/><feMerge><feMergeNode in="cb"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <g filter="url(#glow-py)" stroke="url(#py-grad)" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M32 8c-8 0-12 3-12 8v6h12v2H20c-5 0-8 3-8 10s3 10 8 10h4v-6c0-4 2-6 8-6s8 2 8 6v10c0 5-4 8-12 8s-12-3-12-8"/>
+              <path d="M32 56c8 0 12-3 12-8v-6H32v-2h12c5 0 8-3 8-10s-3-10-8-10h-4v6c0 4-2 6-8 6s-8-2-8-6V16c0-5 4-8 12-8"/>
+              <circle cx="26" cy="17" r="2" fill="#4d9fff" stroke="none"/>
+              <circle cx="38" cy="47" r="2" fill="#a78bfa" stroke="none"/>
+            </g>
+          </svg>
+        </div>
+        <h3>Python</h3>
+        <p>Scripting for automation, keyloggers &amp; exploit development.</p>
+        <div class="skill-bar"><div class="skill-fill" style="--pct:68%; --bar-color:#4d9fff"></div></div>
+      </div>
+
+      <!-- Pentest — Red/Orange -->
+      <div class="skill-card reveal fade-up" id="skill-pentest">
+        <div class="skill-icon-wrap skill-svg-wrap">
+          <svg viewBox="0 0 64 64" class="skill-svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="pt-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ff4d6d"/>
+                <stop offset="100%" stop-color="#ff8c42"/>
+              </linearGradient>
+              <filter id="glow-pt"><feGaussianBlur stdDeviation="2" result="cb"/><feMerge><feMergeNode in="cb"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <g filter="url(#glow-pt)" stroke="url(#pt-grad)" stroke-width="2.2" fill="none" stroke-linecap="round">
+              <circle cx="32" cy="32" r="22"/>
+              <circle cx="32" cy="32" r="14"/>
+              <circle cx="32" cy="32" r="5" fill="#ff4d6d" stroke="none"/>
+              <line x1="32" y1="4" x2="32" y2="10"/>
+              <line x1="32" y1="54" x2="32" y2="60"/>
+              <line x1="4" y1="32" x2="10" y2="32"/>
+              <line x1="54" y1="32" x2="60" y2="32"/>
+              <path d="M44 20 L50 14" stroke-width="2.5"/>
+              <path d="M47 11 L53 17 L50 14 L47 17Z" fill="#ff8c42" stroke="none"/>
+            </g>
+          </svg>
+        </div>
+        <h3>Pentest Kill Chain</h3>
+        <p>Recon, scanning, exploitation &amp; post-exploitation methodology.</p>
+        <div class="skill-bar"><div class="skill-fill" style="--pct:60%; --bar-color:#ff4d6d"></div></div>
+      </div>
+
+      <!-- Web Hacking — Purple -->
+      <div class="skill-card reveal fade-right" id="skill-webhacking">
+        <div class="skill-icon-wrap skill-svg-wrap">
+          <svg viewBox="0 0 64 64" class="skill-svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="wh-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#c77dff"/>
+                <stop offset="100%" stop-color="#4d9fff"/>
+              </linearGradient>
+              <filter id="glow-wh"><feGaussianBlur stdDeviation="2" result="cb"/><feMerge><feMergeNode in="cb"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <g filter="url(#glow-wh)" stroke="url(#wh-grad)" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="8" y="10" width="48" height="32" rx="3"/>
+              <line x1="8" y1="18" x2="56" y2="18"/>
+              <circle cx="13" cy="14" r="1.5" fill="#c77dff" stroke="none"/>
+              <circle cx="18" cy="14" r="1.5" fill="#c77dff" stroke="none"/>
+              <circle cx="23" cy="14" r="1.5" fill="#4d9fff" stroke="none"/>
+              <path d="M18 28 L24 34 L18 40" stroke-width="2.2"/>
+              <line x1="28" y1="40" x2="40" y2="40"/>
+              <line x1="32" y1="42" x2="32" y2="50"/>
+              <line x1="20" y1="54" x2="44" y2="54"/>
+              <path d="M44 24 Q48 20 52 24 Q48 28 44 24Z" fill="#c77dff" stroke="none"/>
+            </g>
+          </svg>
+        </div>
+        <h3>Web Hacking</h3>
+        <p>SQLi, XSS, IDOR, SSRF &amp; OWASP Top 10 attack techniques.</p>
+        <div class="skill-bar"><div class="skill-fill" style="--pct:65%; --bar-color:#c77dff"></div></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS CTA -->
+  <section id="projects-cta" class="cta-section">
+    <div class="cta-simple">
+      <h2>View Projects &amp; <span class="green">Labs</span></h2>
+      <p class="cta-desc">Explore my hands-on offensive security work, from automation scripts and malware experiments to security lab writeups.</p>
+      <a href="projects.html" class="btn-primary btn-large" id="btn-find-projects">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        View Projects
+      </a>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>

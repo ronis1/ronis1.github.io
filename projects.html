@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Ronish Rajbanshi</title>
+  <meta name="description" content="Offensive security projects by Ronish Rajbanshi — SSH automation, keylogger malware, Linux tools, and cybersecurity labs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="projects-page">
+
+  <canvas id="snow-bg"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <ul class="nav-links">
+      <li><a href="index.html#about" id="nav-about-p">About</a></li>
+      <li><a href="index.html#skills" id="nav-skills-p">Skills</a></li>
+      <li><a href="#projects-list" id="nav-projects-p">Projects</a></li>
+      <li><a href="#contact" class="btn-nav" id="nav-contact-p">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- PAGE HERO & FILTER -->
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <h1>My <span class="green">Projects</span></h1>
+      <p class="page-hero-sub" style="margin-top: 1rem; margin-bottom: 2rem;">Select a category</p>
+      
+      <div class="filter-dropdown-wrap">
+        <select id="project-filter" class="filter-select">
+          <option value="all">All</option>
+          <option value="automation">Automation</option>
+          <option value="malware">Malware</option>
+          <option value="linux">Linux</option>
+          <option value="labs">Labs</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects-list" class="projects-section" style="padding-top: 2rem;">
+
+    <div class="projects-grid" id="projects-grid">
+
+      <!-- SSH Automation -->
+      <div class="project-card reveal fade-up" data-category="automation" id="proj-ssh">
+        <div class="project-header">
+          <div class="proj-category-tag automation">Automation</div>
+          <div class="proj-icons">
+            <svg class="proj-icon" viewBox="0 0 24 24" fill="none" stroke="#39ff7a" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 8l3 3-3 3"/><line x1="13" y1="14" x2="17" y2="14"/></svg>
+          </div>
+        </div>
+        <h3 class="proj-title">SSH Automation</h3>
+        <p class="proj-desc">A Bash/Python script that automates SSH connections, credential testing, and remote command execution across multiple hosts. Built to understand how automated lateral movement works in offensive operations.</p>
+        <div class="proj-tags">
+          <span class="tag">Python</span>
+          <span class="tag">Bash</span>
+          <span class="tag">SSH</span>
+          <span class="tag">Networking</span>
+        </div>
+        <div class="proj-footer">
+          <a href="#" class="proj-btn" id="proj-ssh-code">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"/></svg>
+            View Code
+          </a>
+          <span class="proj-status status-done">Completed</span>
+        </div>
+      </div>
+
+      <!-- Keylogger -->
+      <div class="project-card reveal fade-up" data-category="malware" id="proj-keylogger">
+        <div class="project-header">
+          <div class="proj-category-tag malware">Malware</div>
+          <div class="proj-icons">
+            <svg class="proj-icon" viewBox="0 0 24 24" fill="none" stroke="#ff4d6d" stroke-width="1.8"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2z"/><path d="M12 8v4l3 3"/><path d="M8 15h1M12 15h1M16 15h1M10 12h1M14 12h1"/></svg>
+          </div>
+        </div>
+        <h3 class="proj-title">Keylogger Malware</h3>
+        <p class="proj-desc">A Python-based keylogger that captures keystrokes and logs them to a file. Developed for educational understanding of how malware captures credentials and sensitive input — foundational for defensive awareness.</p>
+        <div class="proj-tags">
+          <span class="tag">Python</span>
+          <span class="tag">pynput</span>
+          <span class="tag">Malware Dev</span>
+          <span class="tag">Educational</span>
+        </div>
+        <div class="proj-footer">
+          <a href="#" class="proj-btn proj-btn-red" id="proj-keylogger-code">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"/></svg>
+            View Code
+          </a>
+          <span class="proj-status status-done">Completed</span>
+        </div>
+      </div>
+
+      <!-- Linux placeholder -->
+      <div class="project-card project-empty reveal fade-up" data-category="linux" id="proj-linux-empty">
+        <div class="empty-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#39ff7a" stroke-width="1.5"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/><path d="M15 5l3 3"/></svg>
+        </div>
+        <h3>Linux Project</h3>
+        <p>Coming soon — currently in development. Stay tuned for tools and scripts targeting Linux environments.</p>
+        <span class="proj-status status-wip">In Progress</span>
+      </div>
+
+      <!-- Labs placeholder -->
+      <div class="project-card project-empty reveal fade-up" data-category="labs" id="proj-labs-empty">
+        <div class="empty-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#39ff7a" stroke-width="1.5"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+        </div>
+        <h3>Security Labs</h3>
+        <p>Writeups and solutions from HackTheBox, TryHackMe, and custom lab environments — coming soon.</p>
+        <span class="proj-status status-wip">In Progress</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    <div class="section-header">
+      <h2>Contact <span class="green">Me</span></h2>
+      <p class="section-sub">Open to opportunities, collaborations, or just a good chat about security.</p>
+    </div>
+    <div class="contact-inner" style="justify-content: center; display: flex;">
+      <div class="contact-info" style="width: 100%; max-width: 600px;">
+        <div class="contact-card" id="contact-email">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#39ff7a" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <p class="contact-label">Email</p>
+            <a href="mailto:ronishgaming00@gmail.com" class="contact-value">ronishgaming00@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-card" id="contact-linkedin">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#39ff7a" stroke-width="1.8"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <div>
+            <p class="contact-label">LinkedIn</p>
+            <a href="https://www.linkedin.com/in/ronish-rajbanshi-349b80316/" target="_blank" class="contact-value">Ronish Rajbanshi</a>
+          </div>
+        </div>
+        <div class="contact-card" id="contact-github">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="#39ff7a"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"/></svg>
+          </div>
+          <div>
+            <p class="contact-label">GitHub</p>
+            <a href="https://github.com/ronis1" target="_blank" class="contact-value">@ronis1</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
