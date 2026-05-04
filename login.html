@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Ronish Rajbanshi</title>
+  <meta name="description" content="Simple login page for Ronish Rajbanshi portfolio site." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-page">
+
+  <canvas id="snow-bg"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <ul class="nav-links">
+      <li><a href="index.html#about" id="nav-about-login">About</a></li>
+      <li><a href="index.html#skills" id="nav-skills-login">Skills</a></li>
+      <li><a href="projects.html" id="nav-projects-login">Projects</a></li>
+      <li><a href="login.html" class="btn-nav" id="nav-login-current">Login</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <section class="login-section">
+    <div class="login-card">
+      <div class="login-header">
+        <p class="section-tag">Member Access</p>
+        <h1>Welcome Back</h1>
+        <p class="login-sub">Sign in to continue to your workspace.</p>
+      </div>
+
+      <form class="login-form" action="#" method="post">
+        <div class="login-field">
+          <label for="login-email">Email</label>
+          <input type="email" id="login-email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="login-field">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" name="password" placeholder="••••••••" required />
+        </div>
+        <div class="login-row">
+          <label class="login-remember">
+            <input type="checkbox" name="remember" />
+            Remember me
+          </label>
+          <a class="login-link" href="#">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Sign In</button>
+      </form>
+
+      <p class="login-footer">New here? <a class="login-link" href="#">Create an account</a></p>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
