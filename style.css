@@ -715,16 +715,6 @@ body::before {
   color: var(--text-dim);
 }
 .login-remember input { accent-color: var(--green); }
-.login-helper {
-  color: var(--text-dim);
-  font-size: 0.78rem;
-}
-.login-footer {
-  margin-top: 1.3rem;
-  text-align: center;
-  color: var(--text-dim);
-  font-size: 0.82rem;
-}
 
 /* ============================
    RESPONSIVE
