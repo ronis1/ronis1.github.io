@@ -719,17 +719,6 @@ body::before {
   color: var(--text-dim);
   font-size: 0.78rem;
 }
-.login-helper-btn {
-  background: none;
-  border: none;
-  padding: 0;
-  font: inherit;
-  cursor: default;
-}
-.login-helper-btn:disabled {
-  opacity: 1;
-  cursor: not-allowed;
-}
 .login-footer {
   margin-top: 1.3rem;
   text-align: center;
