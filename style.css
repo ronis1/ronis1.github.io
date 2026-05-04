@@ -726,6 +726,10 @@ body::before {
   font: inherit;
   cursor: default;
 }
+.login-helper-btn:disabled {
+  opacity: 1;
+  cursor: not-allowed;
+}
 .login-footer {
   margin-top: 1.3rem;
   text-align: center;
