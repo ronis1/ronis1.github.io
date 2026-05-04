@@ -33,9 +33,10 @@
         <p class="section-tag">Member Access</p>
         <h1>Welcome Back</h1>
         <p class="login-sub">Sign in to continue to your workspace.</p>
+        <p class="login-note">Demo only — this form doesn't submit credentials.</p>
       </div>
 
-      <form class="login-form" action="#" method="post">
+      <form class="login-form" onsubmit="return false">
         <div class="login-field">
           <label for="login-email">Email</label>
           <input type="email" id="login-email" name="email" placeholder="you@example.com" required />
@@ -49,12 +50,12 @@
             <input type="checkbox" name="remember" />
             Remember me
           </label>
-          <a class="login-link" href="#">Forgot password?</a>
+          <span class="login-helper">Forgot password?</span>
         </div>
         <button type="submit" class="btn-primary btn-full">Sign In</button>
       </form>
 
-      <p class="login-footer">New here? <a class="login-link" href="#">Create an account</a></p>
+      <p class="login-footer">New here? <span class="login-helper">Create an account</span></p>
     </div>
   </section>
 

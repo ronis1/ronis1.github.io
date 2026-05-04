@@ -664,6 +664,11 @@ body::before {
   font-size: 0.92rem;
   line-height: 1.6;
 }
+.login-note {
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  margin-top: 0.35rem;
+}
 .login-form {
   margin-top: 1.6rem;
   display: flex;
@@ -710,12 +715,10 @@ body::before {
   color: var(--text-dim);
 }
 .login-remember input { accent-color: var(--green); }
-.login-link {
-  color: var(--green);
-  text-decoration: none;
+.login-helper {
+  color: var(--text-dim);
   font-size: 0.78rem;
 }
-.login-link:hover { color: var(--text); }
 .login-footer {
   margin-top: 1.3rem;
   text-align: center;
