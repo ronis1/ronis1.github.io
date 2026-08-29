@@ -55,7 +55,7 @@ As we can guess the email which is <a href="mailto:help@support.thm">help@suppor
 <p>After viewing the admin panel,We are redirected to api.php where we can see we are user/3 and not admin ofcourse.I suspect there might Broken Object Level Authorization (BOLA). I intercepted that request and changes it to /user/0,1,2 and 3.</p>
 <p><img src="/images/Support/8th.png" alt="info_user">
 <img src="/images/Support/9th.png" alt="admin_info"></p>
-<p>And boom,in /user/1 we got the Admin email.We also have a master password found in config which we can use it to login.But but the password was wrong until i remove @ from <a href="mailto:support@110.How">support@110.How</a> did i know?Just a just after 10 times.</p>
+<p>And boom,in /user/1 we got the Admin email.We also have a master password found in config which we can use it to login.But but the password was wrong until i remove @ from support@110. How did i know?I got lucky.</p>
 <p><img src="/images/Support/10th.png" alt="admin"></p>
 <h2 id="remote-code-executionrce">Remote Code Execution(RCE)</h2>
 <p>Now,In admin dashboard we can see the data and time getting feature.Guess what i intercepted that and found it was making call to server where we saw a ssh running in enumeration.</p>
